@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stylish shop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Quality Shirts and Pants Available Here....</h2>
+    <p id="welcome"></p>
+    <select id="dressSelect">
+      <option value="baggy">baggy- Rs.1000</option>
+      <option value="cotton shirt">cotton shirt - Rs.400</option>
+      <option value="sweater">sweater - Rs.1200</option>
+      <option value="saree">saree - Rs.800</option>
+      <option value="jeans pant ">jeans pant - Rs.900</option>
+    </select>
+    <input type="number" id="quantity"  min="1">
+    <button onclick="placeOrder()">Place Order</button>
+
+    <p id="orderResult"></p>
+    <button onclick="logout()">Logout</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
